@@ -6,7 +6,7 @@ O sistema visa **conectar idosos com voluntários** (jovens e adultos) a fim de 
 ---
 
 ## 📚 Documentação do Projeto 
-Explore nossa [**Wiki**](wiki) para ver mais detalhes sobre as **tecnologias utilizadas** e a documentação completa.
+Explore nossa [**Wiki**](https://github.com/DannyCMMarques/Front-ProjetoVoluntario-/wiki/Requisitos-do-sistema) para ver mais detalhes sobre as **tecnologias utilizadas** e a documentação completa.
 
 ---
 
