@@ -5,7 +5,7 @@ O sistema visa **conectar idosos com voluntários** (jovens e adultos) a fim de 
 
 ---
 
-## 📚 Documentação do Projeto de Front-end
+## 📚 Documentação do Projeto 
 Explore nossa [**Wiki**](wiki) para ver mais detalhes sobre as **tecnologias utilizadas** e a documentação completa.
 
 ---
