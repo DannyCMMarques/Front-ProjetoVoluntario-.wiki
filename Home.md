@@ -40,7 +40,7 @@ Explore nossa [**Wiki**](wiki) para ver mais detalhes sobre as **tecnologias uti
 ---
 
 ## 🚀 Tecnologias Utilizadas
-Veja mais detalhes sobre as **tecnologias utilizadas** acessando a [**Wiki**](wiki).
+Veja mais detalhes sobre as **tecnologias utilizadas** acessando a [**Wiki**](https://github.com/DannyCMMarques/Front-ProjetoVoluntario-/wiki/Tecnologias-Utilizadas-no-Projeto).
 
 ---
 
