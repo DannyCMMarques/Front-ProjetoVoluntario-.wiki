@@ -55,7 +55,7 @@ Veja mais detalhes sobre as **tecnologias utilizadas** acessando a [**Wiki**](ht
 ---
 
 ## 🔄 Fluxo de Usuário  
-Descubra o funcionamento completo do sistema acessando a página de [**Fluxo de Usuário**](https://github.com/DannyCMMarques/Back-ProjetoVolunt-rio/wiki/Hist%C3%B3ria-de-Fluxo).
+Descubra o funcionamento completo do sistema acessando a página de [**Fluxo de Usuário**](https://github.com/DannyCMMarques/Front-ProjetoVoluntario-/wiki/Hist%C3%B3ria-de-Fluxo).
 
 ---
 
