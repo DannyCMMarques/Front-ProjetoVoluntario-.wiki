@@ -14,8 +14,12 @@
 | RF-007   | Alterar dados idoso               | Média      | Como idoso, quero alterar meus dados...      | RF-006                   |
 | RF-008   | Remover idoso                     | Média      | Como idoso, quero remover meu cadastro...    | RF-006, RF-007           |
 | RF-009   | Listar idosos                     | Média      | Como usuário, quero listar idosos...         | RF-006, RF-007, RF-008   |
+| RF-010   | Cadastrar Atividade               | Alta       | Como voluntário ou idoso, quero cadastrar uma atividade... | -  |
+| RF-011   | Alterar Atividade                 | Média      | Como voluntário ou idoso, quero alterar uma atividade cadastrada... | RF-010 |
+| RF-012   | Remover Atividade                 | Média      | Como voluntário ou idoso, quero remover uma atividade cadastrada... | RF-010, RF-011 |
+| RF-013   | Listar Atividades                 | Média      | Como usuário, quero listar todas as atividades cadastradas... | RF-010, RF-011, RF-012 |
 
-
+---
 
 ## Estórias de Usuários <a name="estorias-de-usuarios"></a>
 
@@ -133,3 +137,55 @@
 **Cenários:**  
 1. **Lista Vazia:** Mensagem "Nenhum idoso cadastrado".  
 2. **Lista Preenchida:** Exibição dos idosos cadastrados.
+
+---
+
+### RF-010 - Cadastrar Atividade
+
+**História:**  
+**Sendo** um voluntário ou idoso,  
+**Eu quero** cadastrar uma nova atividade no sistema  
+**Para** ajudar na organização de encontros e atividades.
+
+**Cenários:**  
+1. **Cadastro Inválido:** Mensagem "Preencha todos os campos corretamente".  
+2. **Cadastro Válido:** Atividade cadastrada com sucesso.
+
+---
+
+### RF-011 - Alterar Atividade
+
+**História:**  
+**Sendo** um voluntário ou idoso,  
+**Eu quero** alterar as informações de uma atividade  
+**Para** manter os dados atualizados.
+
+**Cenários:**  
+1. **Alteração Inválida:** Mensagem "Preencha os campos corretamente".  
+2. **Alteração Válida:** Atividade alterada com sucesso.
+
+---
+
+### RF-012 - Remover Atividade
+
+**História:**  
+**Sendo** um voluntário ou idoso,  
+**Eu quero** remover uma atividade cadastrada  
+**Para** excluir atividades que não serão mais realizadas.
+
+**Cenários:**  
+1. **Remoção Confirmada:** Mensagem "Atividade removida com sucesso".  
+2. **Remoção Cancelada:** Ação interrompida sem alterações.
+
+---
+
+### RF-013 - Listar Atividades
+
+**História:**  
+**Sendo** um usuário,  
+**Eu quero** visualizar a lista de atividades cadastradas  
+**Para** me inscrever e participar.
+
+**Cenários:**  
+1. **Lista Vazia:** Mensagem "Nenhuma atividade cadastrada".  
+2. **Lista Preenchida:** Exibição das atividades cadastradas.
